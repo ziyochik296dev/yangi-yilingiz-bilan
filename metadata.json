@@ -1,0 +1,6 @@
+{
+  "name": "Qishki Qishloq 3D — Qorbobo Sarguzashti",
+  "description": "3D qishki qishloq o'yini: 6 daqiqada 22 ta uyga qog'ozdagi sovg'alarni yetkazing, bug'uli chanada uching, oyoq izlarini kuzating va ertalabdan oldin ulguring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
